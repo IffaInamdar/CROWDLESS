@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sqlmodel
+pandas
+numpy
+scikit-learn
