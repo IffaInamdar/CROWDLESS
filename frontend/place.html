@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Place Details | CROWDLESS</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>CROWDLESS</h1>
+        <p>Know Before You Go</p>
+    </header>
+
+    <main class="place-details-container">
+
+        <a href="index.html">← Back to Home</a>
+
+        <!-- Place Information -->
+        <section id="place-details">
+
+            <h2>Loading place details...</h2>
+
+        </section>
+<!-- Visitor Login -->
+<section id="visitor-login">
+
+    <h2>Visitor Login</h2>
+
+    <p>Login to submit a crowd report.</p>
+
+    <form id="visitor-login-form">
+
+        <label for="visitor-email">Email Address</label>
+
+        <input
+            type="email"
+            id="visitor-email"
+            placeholder="Enter your email"
+            required
+        >
+
+        <label for="visitor-password">Password</label>
+
+        <input
+            type="password"
+            id="visitor-password"
+            placeholder="Enter your password"
+            required
+        >
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <p id="login-message"></p>
+
+</section>
+        <!-- Visitor Crowd Report -->
+        <section id="visitor-report">
+
+            <h2>Report Current Crowd Level</h2>
+
+            <p>
+                Help other visitors by sharing how crowded this place is.
+            </p>
+
+            <form id="crowd-report-form">
+
+                <label for="crowd-level">
+                    Select Current Crowd Level
+                </label>
+
+                <select id="crowd-level" required>
+
+                    <option value="">Choose crowd level</option>
+
+                    <option value="Low">Low</option>
+
+                    <option value="Moderate">Moderate</option>
+
+                    <option value="High">High</option>
+
+                    <option value="Very High">Very High</option>
+
+                </select>
+
+                <label for="estimated-people">
+                    Estimated Number of People (Optional)
+                </label>
+
+                <input
+                    type="number"
+                    id="estimated-people"
+                    min="0"
+                    placeholder="Enter estimated people"
+                >
+
+                <button type="submit">
+                    Submit Crowd Report
+                </button>
+
+            </form>
+
+            <p id="report-message"></p>
+
+        </section>
+
+    </main>
+
+    <script src="js/place.js"></script>
+
+</body>
+
+</html>

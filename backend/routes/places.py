@@ -1,5 +1,4 @@
 from fastapi import APIRouter, Depends, HTTPException
-from fastapi import APIRouter, Depends
 from sqlmodel import Session, select
 
 from backend.database import get_session
@@ -25,7 +24,6 @@ def add_place(
         "message": "Place added successfully!",
         "place": place
     }
-
     
 # Display all places
 @router.get("/")

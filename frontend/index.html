@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CROWDLESS - Know Before You Go</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+/>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">CROWDLESS<span>.</span></div>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#discover">Discover Places</a></li>
+            </ul>
+
+            <button class="login-btn">Login</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+            <p class="tagline">SMART PLACE DISCOVERY</p>
+
+            <h1>Know Before <br> You Go.</h1>
+
+            <p class="hero-description">
+                Check crowd levels, discover nearby places
+                and plan your visit smarter with CROWDLESS.
+            </p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    placeholder="Search restaurants, cafes, gyms..."
+                >
+
+                <button>Search</button>
+            </div>
+
+            <p class="location-text">
+                Currently exploring Pune, Maharashtra
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+
+        <h2>Explore Categories</h2>
+
+        <p>Find the right place at the right time.</p>
+
+        <div class="category-container">
+
+            <div class="category-card">
+                <span>🍽️</span>
+                <h3>Restaurants</h3>
+            </div>
+
+            <div class="category-card">
+                <span>☕</span>
+                <h3>Cafés</h3>
+            </div>
+
+            <div class="category-card">
+                <span>💇</span>
+                <h3>Salons</h3>
+            </div>
+
+            <div class="category-card">
+                <span>🏋️</span>
+                <h3>Gyms</h3>
+            </div>
+
+            <div class="category-card">
+                <span>🛍️</span>
+                <h3>Malls</h3>
+            </div>
+
+            <div class="category-card">
+                <span>🏢</span>
+                <h3>Government Offices</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Discover Places Section -->
+    <section class="discover" id="discover">
+
+        <h2>Discover Places</h2>
+
+        <p>
+            Explore places and check their latest crowd information.
+        </p>
+
+        <div class="empty-state">
+            <h3>Your next destination awaits!</h3>
+
+            <p>
+                Places will appear here as we connect
+                the website to our backend.
+            </p>
+        </div>
+        <!-- CROWDLESS Interactive Map -->
+
+<div class="map-heading">
+    <h2>Explore Places on Map</h2>
+    <p>Find places and check their crowd levels across Pune.</p>
+</div>
+
+<div id="crowdless-map"></div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>CROWDLESS.</h3>
+        <p>Know Before You Go.</p>
+        <p>© 2026 CROWDLESS. All rights reserved.</p>
+    </footer>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <!-- Leaflet JavaScript -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- CROWDLESS JavaScript -->
+<script src="js/app.js"></script>
+
+</body>
+</html>
